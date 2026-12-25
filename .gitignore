@@ -1,0 +1,5 @@
+flowers_data/
+*.keras
+.venv/
+__pycache__/
+.ipynb_checkpoints/
